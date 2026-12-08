@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Savora: fresh seasonal food, warm hospitality and a memorable dining experience.">
+  <title>Savora | Restaurant & Bar</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--bg:#100e0b;--panel:#1b1712;--cream:#f3ece2;--muted:#b3a799;--gold:#c9a24b;--line:rgba(201,162,75,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:'DM Sans',sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.site-header{height:82px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#100e0bf2;position:sticky;top:0;z-index:10;border-bottom:1px solid #ffffff12}.brand{font-family:'Playfair Display',serif;font-size:27px;letter-spacing:3px;font-weight:700}.brand span{color:var(--gold)}.navigation{display:flex;gap:30px}.navigation a{font-size:13px;color:#ddd2c4}.navigation a:hover{color:var(--gold)}.header-book{border:1px solid var(--gold);padding:10px 19px;border-radius:30px;color:var(--gold);font-size:13px}.menu-toggle{display:none;background:none;border:0;color:var(--cream);font-size:24px}
+.hero{min-height:660px;padding:120px 10%;display:flex;align-items:center;position:relative;background:linear-gradient(90deg,rgba(12,10,8,.96),rgba(12,10,8,.78),rgba(12,10,8,.3)),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=90') center/cover}.hero-content{max-width:650px}.eyebrow{font-size:11px;letter-spacing:4px;color:var(--gold);font-weight:700}.hero h1{font:600 clamp(48px,7vw,82px)/1.08 'Playfair Display',serif;margin:22px 0}.hero h1 em,h2 em{color:var(--gold);font-weight:500}.hero-copy{max-width:520px;color:#d0c5b8;font-size:17px}.hero-actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}.button{display:inline-block;padding:13px 25px;border-radius:30px;font-size:13px;font-weight:700;transition:.2s}.button:hover{transform:translateY(-2px)}.gold{background:var(--gold);color:#17120c}.outline{border:1px solid #e8ddce;color:var(--cream)}.hero-note{position:absolute;right:6%;bottom:34px;font-size:10px;letter-spacing:3px;color:#d5c7b4}
+.section{padding:100px 9%;text-align:center}.section h2{font:600 clamp(34px,4.5vw,52px)/1.2 'Playfair Display',serif;margin:12px 0 22px}.section-intro{max-width:720px;margin:0 auto 45px;color:var(--muted)}.about{background:#171310}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin:65px auto 0;max-width:1000px;text-align:left}.values article{border-top:1px solid var(--line);padding-top:20px}.values span{color:var(--gold);font-size:12px}.values h3,.contact h3,.hours h3{font:600 21px 'Playfair Display',serif;color:var(--gold)}.values p{color:var(--muted);font-size:14px}
+.menu-section{background:#100e0b}.menu-tabs{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:35px 0}.tab{background:transparent;color:var(--cream);border:1px solid #64543a;border-radius:30px;padding:10px 23px;cursor:pointer;font:inherit;font-size:13px}.tab.active,.tab:hover{background:var(--gold);border-color:var(--gold);color:#17120c}.menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:1100px;margin:auto;text-align:left}.menu-card{background:var(--panel);padding:13px;border-radius:16px;border:1px solid #ffffff0b;overflow:hidden}.menu-card img{width:100%;height:210px;object-fit:cover;border-radius:11px;display:block}.card-info{padding:14px 5px 6px}.card-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.card-heading h3{font:600 18px 'Playfair Display',serif;margin:0}.price{white-space:nowrap;background:var(--gold);color:#17120c;border-radius:20px;padding:3px 10px;font-size:12px;font-weight:700}.card-info p{color:var(--muted);font-size:13px;margin:12px 0 4px}.allergy-note{color:var(--muted);font-size:13px;margin-top:35px}
+.reservation{background:linear-gradient(rgba(20,16,11,.94),rgba(20,16,11,.94)),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=80') center/cover}.hours{margin:55px auto 0;border-top:1px solid var(--line);padding-top:24px;max-width:400px}.hours p{line-height:2;color:#ded4c8}.contact{background:#0c0b09}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;max-width:900px;margin:55px auto 35px}.contact-grid>div{border-top:1px solid var(--line);padding:16px}.contact-grid p{color:var(--muted);font-size:14px}.contact-grid a:hover{color:var(--gold)}footer{text-align:center;padding:25px;color:#8f8579;background:#090807;font-size:12px}
+@media(max-width:800px){.site-header{height:70px}.navigation{display:none;position:absolute;top:70px;left:0;right:0;background:#15120e;padding:22px 7%;flex-direction:column;gap:18px}.navigation.open{display:flex}.menu-toggle{display:block;margin-left:auto;margin-right:18px}.header-book{padding:8px 12px}.hero{min-height:600px;padding:90px 7%}.section{padding:75px 6%}.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.values{gap:18px}}
+@media(max-width:540px){.menu-grid{grid-template-columns:1fr}.menu-card img{height:230px}.values,.contact-grid{grid-template-columns:1fr}.values{gap:12px}.hero h1{font-size:52px}.hero-copy{font-size:15px}.header-book{font-size:11px}.brand{font-size:22px}}
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">SAVORA<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="navigation">
+      <a href="#home">Home</a><a href="#about">Our Story</a><a href="#menu">Menu</a><a href="#reserve">Reservations</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-book" href="https://wa.me/0633553539?text=Hello%2C%20I%20would%20like%20to%20book%20a%20table">Book a Table</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">RESTAURANT &amp; BAR</p>
+        <h1>Taste the art of<br><em>good food.</em></h1>
+        <p class="hero-copy">Seasonal ingredients, honest cooking and warm hospitality — a table where every meal feels like an occasion.</p>
+        <div class="hero-actions"><a class="button gold" href="https://wa.me/0633553539?text=Hello%2C%20I%20would%20like%20to%20book%20a%20table">Book on WhatsApp</a><a class="button outline" href="#menu">Explore the Menu</a></div>
+      </div>
+      <div class="hero-note">GOOD FOOD · GOOD COMPANY</div>
+    </section>
+
+    <section class="section about" id="about">
+      <p class="eyebrow">OUR STORY</p><h2>Cooked with care,<br><em>served with heart.</em></h2>
+      <p class="section-intro">Savora began with a simple idea: great food should feel generous. Our chefs work every morning with local farmers, fishermen and bakers, turning the best of each season into dishes that are familiar, surprising and always honest.</p>
+      <div class="values">
+        <article><span>01</span><h3>Fresh &amp; local</h3><p>Ingredients from nearby farms and markets, delivered daily.</p></article>
+        <article><span>02</span><h3>Made in-house</h3><p>Bread, sauces and desserts prepared from scratch every day.</p></article>
+        <article><span>03</span><h3>Warm service</h3><p>A friendly team that makes every visit feel special.</p></article>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <p class="eyebrow">THE MENU</p><h2>Made fresh, <em>every day.</em></h2>
+      <p class="section-intro">Explore our selection. Our full menu changes with the seasons.</p>
+      <div class="menu-tabs" role="group" aria-label="Menu categories">
+        <button class="tab active" data-category="starters">Starters</button><button class="tab" data-category="mains">Mains</button><button class="tab" data-category="desserts">Desserts</button><button class="tab" data-category="drinks">Drinks</button>
+      </div>
+      <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+      <p class="allergy-note">Please tell us about any allergies or dietary needs — we'll be happy to adapt.</p>
+    </section>
+
+    <section class="section reservation" id="reserve">
+      <p class="eyebrow">RESERVATIONS</p><h2>Book your <em>table.</em></h2>
+      <p class="section-intro">Send us your request on WhatsApp and we will confirm it with you directly.</p>
+      <a class="button gold" href="https://wa.me/0633553539?text=Hello%2C%20I%20would%20like%20to%20book%20a%20table">Book on WhatsApp</a>
+      <div class="hours"><h3>Opening Hours</h3><p>Monday – Thursday: 12:00 – 23:00<br>Friday – Saturday: 12:00 – 00:00<br>Sunday: 12:00 – 22:00</p></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">VISIT US</p><h2>Find your way to <em>Savora.</em></h2>
+      <div class="contact-grid">
+        <div><h3>Address</h3><p>12 Main Street, Your City</p></div>
+        <div><h3>Phone</h3><p>+112 0633553639</p></div>
+        <div><h3>Email</h3><p><a href="mailto:glory.7tr@gmail.com">glory.7tr@gmail.com</a></p></div>
+      </div>
+      <a class="button gold" href="https://www.google.com/maps/search/?api=1&amp;query=12%20Main%20Street%2C%20Your%20City">Get Directions</a>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Savora. All rights reserved.</footer>
+  <script>
+window.MENU_DATA = {"starters": [{"name": "Burrata & Tomato", "price": "55 DH", "description": "Creamy burrata, ripe tomatoes, basil oil, toasted pine nuts.", "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85"}, {"name": "Grilled Octopus", "price": "75 DH", "description": "Charred octopus, smoked paprika potatoes, lemon dressing.", "image": "https://restaurantinoo.wordpress.com/wp-content/uploads/2026/12/1000029801.jpg?w=1024"}, {"name": "Pumpkin Soup", "price": "45 DH", "description": "Spiced pumpkin, coconut cream, toasted seeds, warm bread.", "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85"}, {"name": "Crispy Calamari", "price": "55 DH", "description": "Lightly fried calamari, garlic aioli, fresh lemon.", "image": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=1000&q=85"}], "mains": [{"name": "Braised Lamb Shank", "price": "130 DH", "description": "Eight-hour lamb, root vegetable purée, rosemary jus.", "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1000&q=85"}, {"name": "Pan-Seared Sea Bass", "price": "120 DH", "description": "Crisp skin, saffron sauce, charred greens, new potatoes.", "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=85"}, {"name": "Grilled Ribeye", "price": "160 DH", "description": "300 g ribeye, peppercorn sauce, hand-cut fries.", "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85"}], "desserts": [{"name": "Chocolate Fondant", "price": "45 DH", "description": "Warm dark chocolate centre, vanilla ice cream.", "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85"}, {"name": "Crème Brûlée", "price": "40 DH", "description": "Classic vanilla custard with a caramelised crust.", "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=85"}, {"name": "Fruit Tart", "price": "40 DH", "description": "Buttery pastry, almond cream, fruit of the season.", "image": "https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=1000&q=85"}, {"name": "Affogato", "price": "35 DH", "description": "Vanilla gelato with a shot of hot espresso.", "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1000&q=85"}], "drinks": [{"name": "Mint Lemonade", "price": "25 DH", "description": "Pressed lemon, fresh mint, a touch of honey.", "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1000&q=85"}, {"name": "House Mocktail", "price": "35 DH", "description": "Seasonal fruit, ginger, sparkling water.", "image": "https://restaurantinoo.wordpress.com/wp-content/uploads/2026/12/1000029802.jpg?w=768"}, {"name": "Specialty Coffee", "price": "20 DH", "description": "Espresso, cappuccino, flat white or filter.", "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=85"}, {"name": "Artisan Tea", "price": "20 DH", "description": "A rotating selection of loose-leaf teas.", "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=85"}]};\n
+  </script>
+  <script>
+const grid = document.getElementById("menu-grid");
+const tabs = document.querySelectorAll(".tab");
+
+function renderMenu(category) {
+  grid.innerHTML = (window.MENU_DATA[category] || []).map(item => `
+    <article class="menu-card">
+      <img src="${item.image}" alt="${item.name}" loading="lazy">
+      <div class="card-info">
+        <div class="card-heading"><h3>${item.name}</h3><span class="price">${item.price}</span></div>
+        <p>${item.description}</p>
+      </div>
+    </article>`).join("");
+}
+tabs.forEach(tab => tab.addEventListener("click", () => {
+  tabs.forEach(t => t.classList.toggle("active", t === tab));
+  renderMenu(tab.dataset.category);
+}));
+renderMenu("starters");
+document.getElementById("year").textContent = new Date().getFullYear();
+
+const toggle = document.querySelector(".menu-toggle");
+const nav = document.querySelector(".navigation");
+toggle.addEventListener("click", () => {
+  const opened = nav.classList.toggle("open");
+  toggle.setAttribute("aria-expanded", String(opened));
+});
+nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => nav.classList.remove("open")));
+
+  </script>
+</body>
+</html>
